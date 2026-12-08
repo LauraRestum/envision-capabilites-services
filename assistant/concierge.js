@@ -284,11 +284,11 @@
    *                                                                     *
    * HONESTY BY CONSTRUCTION: we index ONLY the `catalogs` and           *
    * `equipment` tables, never the prose (summary, overview, stats,      *
-   * callouts). That deliberately keeps the two flagged-for-verification *
-   * items out of the index entirely, because they live only in prose:   *
-   * the specialty [VERIFY w/ Steve] embroidery/HTV notes and the        *
-   * 610 N Main Street contact-center address. They are unreachable from *
-   * this layer and stay that way until a human confirms them.           *
+   * callouts). That deliberately keeps the flagged-for-verification     *
+   * item out of the index entirely, because it lives only in prose:     *
+   * the specialty [VERIFY w/ Steve] embroidery/HTV notes. It is         *
+   * unreachable from this layer and stays that way until a human        *
+   * confirms it.                                                        *
    * ------------------------------------------------------------------ */
   var CATALOG = window.ENVISION_CATALOG || null;
   var catMini = null;
