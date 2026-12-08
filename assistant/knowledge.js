@@ -147,7 +147,7 @@ window.ENVISION_INTENTS = [
     label: "Where we are",
     triggers: ["location", "locations", "address", "where are you", "where are you located",
       "headquarters", "hq", "directions", "map", "campuses", "phone number", "main number"],
-    answer: "Envision operates two campuses. The Dallas campus is at 1801 Valley View Lane, Farmers Branch, TX 75234, (214) 821-2375. The Wichita campus is at 2301 S. Water Street, Wichita, KS 67213, (316) 522-3232.",
+    answer: "Envision operates two campuses. The Dallas campus is at 1801 Valley View Lane, Farmers Branch, TX 75234, (214) 821-2375. The Wichita campus is at 2301 S. Water Street, Wichita, KS 67213, (316) 440-1500.",
     next: {action:"section", target:"Campuses", label:"Tour the campuses"},
     deeper: [
       {label:"What does each campus run?", intent:"campus-capabilities"}
