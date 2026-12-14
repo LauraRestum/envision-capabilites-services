@@ -5,6 +5,10 @@
   "rewrites": [
     { "source": "/allyantbraille", "destination": "https://envision-print-allyant-portal.vercel.app/allyantbraille" },
     { "source": "/allyantbraille/:path*", "destination": "https://envision-print-allyant-portal.vercel.app/allyantbraille/:path*" },
+    { "source": "/BSCCAD", "destination": "https://vendors.workwithenvision.com/BSCCAD" },
+    { "source": "/BSCCAD/:path*", "destination": "https://vendors.workwithenvision.com/BSCCAD/:path*" },
+    { "source": "/bsccad", "destination": "https://vendors.workwithenvision.com/BSCCAD" },
+    { "source": "/bsccad/:path*", "destination": "https://vendors.workwithenvision.com/BSCCAD/:path*" },
     { "source": "/envision-bsc-logo.png", "destination": "/state/envision-bsc-logo.png" },
     { "source": "/Envision-State-Department-Ordering-Guide.pdf", "destination": "/state/Envision-State-Department-Ordering-Guide.pdf" }
   ],
